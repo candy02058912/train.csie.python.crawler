@@ -3,8 +3,8 @@
   "topic": "aip479cert",
   "notified": true,
   "last_check": {
-    "checked_at": "2026-12-03T19:50:05.296647+00:00",
-    "run_url": "https://github.com/candy02058912/train.csie.python.crawler/actions/runs/47189300579",
+    "checked_at": "2026-12-04T10:23:37.542133+00:00",
+    "run_url": "https://github.com/candy02058912/train.csie.python.crawler/actions/runs/47315468719",
     "run_attempt": "1",
     "status": "已可領取證書",
     "result": "success",
